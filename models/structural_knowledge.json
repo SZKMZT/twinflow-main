@@ -361,14 +361,8 @@
       "MotorFault",
       "SpeedCalibrationFault"
     ],
-    "CC": [
-      "EmergencyStop"
-    ],
     "CLT": [
-      "IMeasurementFault",
-      "IncreasedDampingFault",
       "MotorFault",
-      "PeWrongCalibration",
       "WearFault"
     ],
     "RB": [
@@ -377,15 +371,9 @@
       "SpeedCalibrationFault"
     ],
     "RC": [
-      "EmergencyStop",
-      "IncreasedDampingFault",
       "PeDefect",
-      "PeWrongCalibration",
       "SpeedCalibrationFault",
       "WearFault"
-    ],
-    "RS": [
-      "PeDefect"
     ]
   },
   "faults_by_component": {
@@ -393,11 +381,7 @@
       "MotorFault",
       "SpeedCalibrationFault"
     ],
-    "CC_3": [
-      "EmergencyStop"
-    ],
     "CLT_89": [
-      "PeWrongCalibration",
       "WearFault"
     ],
     "RB_11": [
@@ -413,45 +397,17 @@
       "EmergencyStop",
       "MotorFault"
     ],
-    "RC_116": [
-      "SpeedCalibrationFault"
-    ],
-    "RC_119": [
-      "SpeedCalibrationFault"
-    ],
     "RC_56": [
       "WearFault"
-    ],
-    "RC_77": [
-      "PeDefect"
-    ],
-    "RC_98": [
-      "PeDefect"
-    ],
-    "RS_4": [
-      "PeDefect"
     ],
     "AMR_3": [
       "ChargeEmpty"
     ],
-    "CLT_108": [
-      "MotorFault"
-    ],
-    "CLT_125": [
-      "PeWrongCalibration"
-    ],
-    "CLT_47": [
-      "IncreasedDampingFault"
-    ],
-    "CLT_59": [
-      "IMeasurementFault",
-      "MotorFault"
-    ],
-    "RC_41": [
-      "IncreasedDampingFault"
-    ],
     "RC_49": [
       "PeDefect"
+    ],
+    "CLT_59": [
+      "MotorFault"
     ],
     "RB_22": [
       "EmergencyStop",
@@ -460,23 +416,8 @@
     "RB_6": [
       "SpeedCalibrationFault"
     ],
-    "RC_129": [
-      "PeWrongCalibration"
-    ],
     "RC_135": [
       "SpeedCalibrationFault"
-    ],
-    "RC_38": [
-      "PeWrongCalibration"
-    ],
-    "RC_46": [
-      "WearFault"
-    ],
-    "RC_91": [
-      "SpeedCalibrationFault"
-    ],
-    "RC_144": [
-      "EmergencyStop"
     ],
     "RB_2": [
       "SpeedCalibrationFault"
