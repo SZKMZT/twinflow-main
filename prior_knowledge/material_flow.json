@@ -1,0 +1,1845 @@
+{
+    "metadata":  {
+                     "name":  "HSU TwinFlow material-flow graph",
+                     "transportedItem":  "Each edge has transportedItem set to pallet, piece, or defect. Pallet edges represent pallet movement. Piece edges represent normal product/piece movement. Defect edges represent nonconforming product movement to sink components.",
+                     "boundaryNodes":  "External boundary nodes were removed. Existing nodes may have is_source or is_sink set to true when they represent a material-flow boundary.",
+                     "on_pallet":  "True only on piece edges where the same directed source-target pair also has a pallet movement edge."
+                 },
+    "nodes":  [
+                  {
+                      "id":  "CC_1",
+                      "type":  "CC",
+                      "is_source":  true
+                  },
+                  {
+                      "id":  "CC_2",
+                      "type":  "CC"
+                  },
+                  {
+                      "id":  "CC_3",
+                      "type":  "CC"
+                  },
+                  {
+                      "id":  "CC_4",
+                      "type":  "CC"
+                  },
+                  {
+                      "id":  "CC_5",
+                      "type":  "CC"
+                  },
+                  {
+                      "id":  "CC_6",
+                      "type":  "CC"
+                  },
+                  {
+                      "id":  "CC_16",
+                      "type":  "CC"
+                  },
+                  {
+                      "id":  "CC_17",
+                      "type":  "CC"
+                  },
+                  {
+                      "id":  "CC_18",
+                      "type":  "CC"
+                  },
+                  {
+                      "id":  "CC_19",
+                      "type":  "CC"
+                  },
+                  {
+                      "id":  "CC_20",
+                      "type":  "CC"
+                  },
+                  {
+                      "id":  "CC_LP",
+                      "type":  "CC",
+                      "is_sink":  true
+                  },
+                  {
+                      "id":  "PR_7",
+                      "type":  "PR"
+                  },
+                  {
+                      "id":  "RC_8",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_9",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_10",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_11",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_12",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_13",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_14",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "CLT_15",
+                      "type":  "CLT"
+                  },
+                  {
+                      "id":  "RC_22",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_23",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_24",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_25",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_26",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_27",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "CLT_28",
+                      "type":  "CLT"
+                  },
+                  {
+                      "id":  "RC_29",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_30",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_31",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_32",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_33",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_34",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_35",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_36",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_37",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_38",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_39",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "CLT_40",
+                      "type":  "CLT"
+                  },
+                  {
+                      "id":  "RC_60",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_61",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_62",
+                      "type":  "RC",
+                      "is_sink":  true
+                  },
+                  {
+                      "id":  "RC_63",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_64",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_65",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_66",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_67",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_68",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_69",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_70",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_71",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_72",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RB_12",
+                      "type":  "RB"
+                  },
+                  {
+                      "id":  "RC_41",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_42",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_43",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_44",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_45",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_46",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "CLT_47",
+                      "type":  "CLT"
+                  },
+                  {
+                      "id":  "RC_48",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_49",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_50",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_51",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_52",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_53",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_54",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_55",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_56",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_57",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_58",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "CLT_59",
+                      "type":  "CLT"
+                  },
+                  {
+                      "id":  "RC_84",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_85",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_86",
+                      "type":  "RC",
+                      "is_sink":  true
+                  },
+                  {
+                      "id":  "RC_74",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_75",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_76",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_77",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_78",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_79",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_80",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_81",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_82",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_83",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RB_11",
+                      "type":  "RB"
+                  },
+                  {
+                      "id":  "AMR_1",
+                      "type":  "AMR"
+                  },
+                  {
+                      "id":  "AMR_2",
+                      "type":  "AMR"
+                  },
+                  {
+                      "id":  "AMR_3",
+                      "type":  "AMR"
+                  },
+                  {
+                      "id":  "RS_1",
+                      "type":  "RS",
+                      "shared_with":  [
+                                          "RB_1"
+                                      ]
+                  },
+                  {
+                      "id":  "RS_2",
+                      "type":  "RS",
+                      "shared_with":  [
+                                          "RB_2"
+                                      ]
+                  },
+                  {
+                      "id":  "RS_3",
+                      "type":  "RS",
+                      "shared_with":  [
+                                          "RB_3"
+                                      ]
+                  },
+                  {
+                      "id":  "RS_4",
+                      "type":  "RS",
+                      "shared_with":  [
+                                          "RB_4"
+                                      ]
+                  },
+                  {
+                      "id":  "RS_5",
+                      "type":  "RS",
+                      "shared_with":  [
+                                          "RB_5"
+                                      ]
+                  },
+                  {
+                      "id":  "RS_6",
+                      "type":  "RS",
+                      "shared_with":  [
+                                          "RB_6"
+                                      ]
+                  },
+                  {
+                      "id":  "RC_87",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_88",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "CLT_89",
+                      "type":  "CLT"
+                  },
+                  {
+                      "id":  "RC_90",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_91",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_92",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_93",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_94",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_95",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "CLT_96",
+                      "type":  "CLT"
+                  },
+                  {
+                      "id":  "RC_97",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_98",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_99",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_100",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_101",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_102",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_103",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_104",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_105",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_106",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_107",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "CLT_108",
+                      "type":  "CLT"
+                  },
+                  {
+                      "id":  "RC_109",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_110",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_111",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_112",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_113",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_114",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_115",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_116",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_117",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RB_22",
+                      "type":  "RB"
+                  },
+                  {
+                      "id":  "RC_119",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_120",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_121",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_122",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_123",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_124",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "CLT_125",
+                      "type":  "CLT"
+                  },
+                  {
+                      "id":  "RC_126",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_127",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_128",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_129",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_130",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_131",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_132",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_133",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_134",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_135",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_136",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "CLT_137",
+                      "type":  "CLT"
+                  },
+                  {
+                      "id":  "RC_138",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_139",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_140",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_141",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_142",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_143",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_144",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_145",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RC_146",
+                      "type":  "RC"
+                  },
+                  {
+                      "id":  "RB_21",
+                      "type":  "RB"
+                  },
+                  {
+                      "id":  "PR_118",
+                      "type":  "PR"
+                  },
+                  {
+                      "id":  "CC_147",
+                      "type":  "CC"
+                  },
+                  {
+                      "id":  "CC_148",
+                      "type":  "CC"
+                  },
+                  {
+                      "id":  "CC_149",
+                      "type":  "CC"
+                  },
+                  {
+                      "id":  "CC_150",
+                      "type":  "CC"
+                  },
+                  {
+                      "id":  "CC_151",
+                      "type":  "CC"
+                  },
+                  {
+                      "id":  "CC_152",
+                      "type":  "CC"
+                  },
+                  {
+                      "id":  "CC_153",
+                      "type":  "CC",
+                      "is_source":  true
+                  },
+                  {
+                      "id":  "CC_154",
+                      "type":  "CC"
+                  },
+                  {
+                      "id":  "CC_155",
+                      "type":  "CC"
+                  },
+                  {
+                      "id":  "CC_156",
+                      "type":  "CC"
+                  },
+                  {
+                      "id":  "CC_157",
+                      "type":  "CC"
+                  },
+                  {
+                      "id":  "CC_158",
+                      "type":  "CC",
+                      "is_sink":  true
+                  },
+                  {
+                      "id":  "RB_1",
+                      "type":  "RB"
+                  },
+                  {
+                      "id":  "RB_2",
+                      "type":  "RB"
+                  },
+                  {
+                      "id":  "RB_3",
+                      "type":  "RB"
+                  },
+                  {
+                      "id":  "RB_4",
+                      "type":  "RB"
+                  },
+                  {
+                      "id":  "RB_5",
+                      "type":  "RB"
+                  },
+                  {
+                      "id":  "RB_6",
+                      "type":  "RB"
+                  }
+              ],
+    "edges":  [
+                  {
+                      "source":  "CC_1",
+                      "target":  "CC_2",
+                      "transportedItem":  "pallet"
+                  },
+                  {
+                      "source":  "CC_2",
+                      "target":  "CC_3",
+                      "transportedItem":  "pallet"
+                  },
+                  {
+                      "source":  "CC_3",
+                      "target":  "CC_4",
+                      "transportedItem":  "pallet"
+                  },
+                  {
+                      "source":  "CC_4",
+                      "target":  "CC_5",
+                      "transportedItem":  "pallet"
+                  },
+                  {
+                      "source":  "CC_5",
+                      "target":  "CC_6",
+                      "transportedItem":  "pallet"
+                  },
+                  {
+                      "source":  "CC_16",
+                      "target":  "CC_17",
+                      "transportedItem":  "pallet"
+                  },
+                  {
+                      "source":  "CC_17",
+                      "target":  "CC_18",
+                      "transportedItem":  "pallet"
+                  },
+                  {
+                      "source":  "CC_18",
+                      "target":  "CC_19",
+                      "transportedItem":  "pallet"
+                  },
+                  {
+                      "source":  "CC_19",
+                      "target":  "CC_20",
+                      "transportedItem":  "pallet"
+                  },
+                  {
+                      "source":  "RC_8",
+                      "target":  "RC_9",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_9",
+                      "target":  "RC_10",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_10",
+                      "target":  "RC_11",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_11",
+                      "target":  "RC_12",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_12",
+                      "target":  "RC_13",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_13",
+                      "target":  "RC_14",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_22",
+                      "target":  "RC_23",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_23",
+                      "target":  "RC_24",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_24",
+                      "target":  "RC_25",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_25",
+                      "target":  "RC_26",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_26",
+                      "target":  "RC_27",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_29",
+                      "target":  "RC_30",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_30",
+                      "target":  "RC_31",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_31",
+                      "target":  "RC_32",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_32",
+                      "target":  "RC_33",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_33",
+                      "target":  "RC_34",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_34",
+                      "target":  "RC_35",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_35",
+                      "target":  "RC_36",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_36",
+                      "target":  "RC_37",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_37",
+                      "target":  "RC_38",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_38",
+                      "target":  "RC_39",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_60",
+                      "target":  "RC_61",
+                      "transportedItem":  "defect"
+                  },
+                  {
+                      "source":  "RC_61",
+                      "target":  "RC_62",
+                      "transportedItem":  "defect"
+                  },
+                  {
+                      "source":  "RC_63",
+                      "target":  "RC_64",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_64",
+                      "target":  "RC_65",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_65",
+                      "target":  "RC_66",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_66",
+                      "target":  "RC_67",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_68",
+                      "target":  "RC_69",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_69",
+                      "target":  "RC_70",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_70",
+                      "target":  "RC_71",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_71",
+                      "target":  "RC_72",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_41",
+                      "target":  "RC_42",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_42",
+                      "target":  "RC_43",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_43",
+                      "target":  "RC_44",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_44",
+                      "target":  "RC_45",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_45",
+                      "target":  "RC_46",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_48",
+                      "target":  "RC_49",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_49",
+                      "target":  "RC_50",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_50",
+                      "target":  "RC_51",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_51",
+                      "target":  "RC_52",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_52",
+                      "target":  "RC_53",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_53",
+                      "target":  "RC_54",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_54",
+                      "target":  "RC_55",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_55",
+                      "target":  "RC_56",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_56",
+                      "target":  "RC_57",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_57",
+                      "target":  "RC_58",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_84",
+                      "target":  "RC_85",
+                      "transportedItem":  "defect"
+                  },
+                  {
+                      "source":  "RC_85",
+                      "target":  "RC_86",
+                      "transportedItem":  "defect"
+                  },
+                  {
+                      "source":  "RC_74",
+                      "target":  "RC_75",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_75",
+                      "target":  "RC_76",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_76",
+                      "target":  "RC_77",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_77",
+                      "target":  "RC_78",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_79",
+                      "target":  "RC_80",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_80",
+                      "target":  "RC_81",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_81",
+                      "target":  "RC_82",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_82",
+                      "target":  "RC_83",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_90",
+                      "target":  "RC_91",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_91",
+                      "target":  "RC_92",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_92",
+                      "target":  "RC_93",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_93",
+                      "target":  "RC_94",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_94",
+                      "target":  "RC_95",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_97",
+                      "target":  "RC_98",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_98",
+                      "target":  "RC_99",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_99",
+                      "target":  "RC_100",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_100",
+                      "target":  "RC_101",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_101",
+                      "target":  "RC_102",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_102",
+                      "target":  "RC_103",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_103",
+                      "target":  "RC_104",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_104",
+                      "target":  "RC_105",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_105",
+                      "target":  "RC_106",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_106",
+                      "target":  "RC_107",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_109",
+                      "target":  "RC_110",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_110",
+                      "target":  "RC_111",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_111",
+                      "target":  "RC_112",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_112",
+                      "target":  "RC_113",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_114",
+                      "target":  "RC_115",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_115",
+                      "target":  "RC_116",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_116",
+                      "target":  "RC_117",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_119",
+                      "target":  "RC_120",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_120",
+                      "target":  "RC_121",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_121",
+                      "target":  "RC_122",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_122",
+                      "target":  "RC_123",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_123",
+                      "target":  "RC_124",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_126",
+                      "target":  "RC_127",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_127",
+                      "target":  "RC_128",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_128",
+                      "target":  "RC_129",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_129",
+                      "target":  "RC_130",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_130",
+                      "target":  "RC_131",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_131",
+                      "target":  "RC_132",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_132",
+                      "target":  "RC_133",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_133",
+                      "target":  "RC_134",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_134",
+                      "target":  "RC_135",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_135",
+                      "target":  "RC_136",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_138",
+                      "target":  "RC_139",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_139",
+                      "target":  "RC_140",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_140",
+                      "target":  "RC_141",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_141",
+                      "target":  "RC_142",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_143",
+                      "target":  "RC_144",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_144",
+                      "target":  "RC_145",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_145",
+                      "target":  "RC_146",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "CC_154",
+                      "target":  "CC_155",
+                      "transportedItem":  "pallet"
+                  },
+                  {
+                      "source":  "CC_155",
+                      "target":  "CC_156",
+                      "transportedItem":  "pallet"
+                  },
+                  {
+                      "source":  "CC_156",
+                      "target":  "CC_157",
+                      "transportedItem":  "pallet"
+                  },
+                  {
+                      "source":  "CC_157",
+                      "target":  "CC_158",
+                      "transportedItem":  "pallet"
+                  },
+                  {
+                      "source":  "CC_6",
+                      "target":  "CC_16",
+                      "transportedItem":  "pallet"
+                  },
+                  {
+                      "source":  "PR_7",
+                      "target":  "RC_8",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_14",
+                      "target":  "CLT_15",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "CLT_15",
+                      "target":  "RC_22",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_27",
+                      "target":  "CLT_28",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "CLT_28",
+                      "target":  "RC_29",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_39",
+                      "target":  "CLT_40",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "CLT_40",
+                      "target":  "RC_60",
+                      "transportedItem":  "defect"
+                  },
+                  {
+                      "source":  "CLT_40",
+                      "target":  "RC_63",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_67",
+                      "target":  "RC_68",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_34",
+                      "target":  "RB_12",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RB_12",
+                      "target":  "RC_34",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "CLT_15",
+                      "target":  "RC_41",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_46",
+                      "target":  "CLT_47",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "CLT_47",
+                      "target":  "RC_48",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_58",
+                      "target":  "CLT_59",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "CLT_59",
+                      "target":  "RC_84",
+                      "transportedItem":  "defect"
+                  },
+                  {
+                      "source":  "CLT_59",
+                      "target":  "RC_74",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_78",
+                      "target":  "RC_79",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_52",
+                      "target":  "RB_11",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RB_11",
+                      "target":  "RC_52",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_72",
+                      "target":  "AMR_1",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_83",
+                      "target":  "AMR_1",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_72",
+                      "target":  "AMR_2",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_83",
+                      "target":  "AMR_2",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_72",
+                      "target":  "AMR_3",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_83",
+                      "target":  "AMR_3",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "AMR_1",
+                      "target":  "RS_1",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RS_1",
+                      "target":  "AMR_1",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "AMR_1",
+                      "target":  "RS_2",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RS_2",
+                      "target":  "AMR_1",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "AMR_1",
+                      "target":  "RS_3",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RS_3",
+                      "target":  "AMR_1",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "AMR_1",
+                      "target":  "RS_4",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RS_4",
+                      "target":  "AMR_1",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "AMR_1",
+                      "target":  "RS_5",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RS_5",
+                      "target":  "AMR_1",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "AMR_1",
+                      "target":  "RS_6",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RS_6",
+                      "target":  "AMR_1",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "AMR_2",
+                      "target":  "RS_1",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RS_1",
+                      "target":  "AMR_2",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "AMR_2",
+                      "target":  "RS_2",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RS_2",
+                      "target":  "AMR_2",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "AMR_2",
+                      "target":  "RS_3",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RS_3",
+                      "target":  "AMR_2",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "AMR_2",
+                      "target":  "RS_4",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RS_4",
+                      "target":  "AMR_2",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "AMR_2",
+                      "target":  "RS_5",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RS_5",
+                      "target":  "AMR_2",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "AMR_2",
+                      "target":  "RS_6",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RS_6",
+                      "target":  "AMR_2",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "AMR_3",
+                      "target":  "RS_1",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RS_1",
+                      "target":  "AMR_3",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "AMR_3",
+                      "target":  "RS_2",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RS_2",
+                      "target":  "AMR_3",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "AMR_3",
+                      "target":  "RS_3",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RS_3",
+                      "target":  "AMR_3",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "AMR_3",
+                      "target":  "RS_4",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RS_4",
+                      "target":  "AMR_3",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "AMR_3",
+                      "target":  "RS_5",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RS_5",
+                      "target":  "AMR_3",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "AMR_3",
+                      "target":  "RS_6",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RS_6",
+                      "target":  "AMR_3",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "AMR_1",
+                      "target":  "RC_87",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "AMR_2",
+                      "target":  "RC_87",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "AMR_3",
+                      "target":  "RC_87",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "CLT_89",
+                      "target":  "RC_90",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_95",
+                      "target":  "CLT_96",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "CLT_96",
+                      "target":  "RC_97",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_107",
+                      "target":  "CLT_108",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "CLT_108",
+                      "target":  "RC_109",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_113",
+                      "target":  "RC_114",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_102",
+                      "target":  "RB_22",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RB_22",
+                      "target":  "RC_102",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "CLT_89",
+                      "target":  "RC_119",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_124",
+                      "target":  "CLT_125",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "CLT_125",
+                      "target":  "RC_126",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_136",
+                      "target":  "CLT_137",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "CLT_137",
+                      "target":  "RC_138",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_142",
+                      "target":  "RC_143",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_131",
+                      "target":  "RB_21",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RB_21",
+                      "target":  "RC_131",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_117",
+                      "target":  "PR_118",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_146",
+                      "target":  "PR_118",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_87",
+                      "target":  "RC_88",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "RC_88",
+                      "target":  "CLT_89",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "CC_20",
+                      "target":  "CC_LP",
+                      "transportedItem":  "pallet"
+                  },
+                  {
+                      "source":  "CC_1",
+                      "target":  "CC_2",
+                      "transportedItem":  "piece",
+                      "on_pallet":  true
+                  },
+                  {
+                      "source":  "CC_2",
+                      "target":  "CC_3",
+                      "transportedItem":  "piece",
+                      "on_pallet":  true
+                  },
+                  {
+                      "source":  "CC_3",
+                      "target":  "CC_4",
+                      "transportedItem":  "piece",
+                      "on_pallet":  true
+                  },
+                  {
+                      "source":  "CC_4",
+                      "target":  "CC_5",
+                      "transportedItem":  "piece",
+                      "on_pallet":  true
+                  },
+                  {
+                      "source":  "CC_5",
+                      "target":  "CC_6",
+                      "transportedItem":  "piece",
+                      "on_pallet":  true
+                  },
+                  {
+                      "source":  "CC_6",
+                      "target":  "PR_7",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "PR_118",
+                      "target":  "CC_147",
+                      "transportedItem":  "piece"
+                  },
+                  {
+                      "source":  "CC_147",
+                      "target":  "CC_154",
+                      "transportedItem":  "piece",
+                      "on_pallet":  true
+                  },
+                  {
+                      "source":  "CC_154",
+                      "target":  "CC_155",
+                      "transportedItem":  "piece",
+                      "on_pallet":  true
+                  },
+                  {
+                      "source":  "CC_155",
+                      "target":  "CC_156",
+                      "transportedItem":  "piece",
+                      "on_pallet":  true
+                  },
+                  {
+                      "source":  "CC_156",
+                      "target":  "CC_157",
+                      "transportedItem":  "piece",
+                      "on_pallet":  true
+                  },
+                  {
+                      "source":  "CC_157",
+                      "target":  "CC_158",
+                      "transportedItem":  "piece",
+                      "on_pallet":  true
+                  },
+                  {
+                      "source":  "CC_153",
+                      "target":  "CC_152",
+                      "transportedItem":  "pallet"
+                  },
+                  {
+                      "source":  "CC_152",
+                      "target":  "CC_151",
+                      "transportedItem":  "pallet"
+                  },
+                  {
+                      "source":  "CC_151",
+                      "target":  "CC_150",
+                      "transportedItem":  "pallet"
+                  },
+                  {
+                      "source":  "CC_150",
+                      "target":  "CC_149",
+                      "transportedItem":  "pallet"
+                  },
+                  {
+                      "source":  "CC_149",
+                      "target":  "CC_148",
+                      "transportedItem":  "pallet"
+                  },
+                  {
+                      "source":  "CC_148",
+                      "target":  "CC_147",
+                      "transportedItem":  "pallet"
+                  },
+                  {
+                      "source":  "CC_147",
+                      "target":  "CC_154",
+                      "transportedItem":  "pallet"
+                  }
+              ]
+}
